@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
@@ -82,3 +83,7 @@ Full-Stack Developer (Personal Project)
 ## Author
 Ken Leinard V. Dulalia
 0ec124d3cc1483c689469cef7248aa34c75cb972
+=======
+# glowcare-system
+Full-stack booking management system integrating Laravel backend and WordPress frontend. Built for managing apartment reservations with admin dashboard, booking workflow, and database-driven operations using PHP, MySQL, and modern web technologies.
+>>>>>>> 05049ac15c0b7e56db256c957577d984efd7d21a
